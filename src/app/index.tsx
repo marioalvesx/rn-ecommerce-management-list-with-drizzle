@@ -74,8 +74,8 @@ export default function Index() {
   return (
     <View style={{ flex: 1, paddingTop: 72, gap: 16 }}>
       <View style={{ padding: 24, gap: 12 }}>
-        <Input placeholder="Nome do Produto" onChangeText={setNameNewProduct} />
-        <Button title="Adicionar produto" onPress={handleAddProduct} />
+        <Input placeholder="Product Name" onChangeText={setNameNewProduct} />
+        <Button title="Add product" onPress={handleAddProduct} />
       </View>
       <FlatList
         data={categories}
